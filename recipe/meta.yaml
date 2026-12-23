@@ -3,7 +3,7 @@
 
 package:
   name: r-cnorm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3db0c30ff7c22361ae2888eddbd1fe4772980c0223dd03153df638c7cbfaba09
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
